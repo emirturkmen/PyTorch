@@ -1,10 +1,11 @@
 <!-- ml-akademi-index -->
-# ML Akademi — Çözümlerim ve Notlarım
+# ML Academy — Solutions & Notes
 
-Bu depo [ML Akademi](http://127.0.0.1:8765/) üzerinden yaptığım alıştırma çözümlerini, yorumlarımı ve ders notlarımı içerir.
+Exercise solutions, labs, notes, and experiments synced from [ML Academy](http://127.0.0.1:8765/).
 
-## Dersler & Lablar
+## Lessons & Labs
 
-| Çalışma | Dosyalar | Not / Durum | Son güncelleme |
+| Item | Files | Status / Notes | Last Updated |
 | --- | --- | --- | --- |
+| Autograd: Otomatik Derivative | [`py`](core/pt-autograd.py) · [`ipynb`](core/pt-autograd.ipynb) | 3/3 exercises · 2 notes | 2026-12-01 23:09 |
 | Tensörler: GPU'ya Hazır NumPy | [`py`](core/pt-tensors.py) · [`ipynb`](core/pt-tensors.ipynb) | 3/3 alıştırma · 2 not | 2026-12-01 21:35 |
